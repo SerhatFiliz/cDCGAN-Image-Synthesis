@@ -1,0 +1,11 @@
+.ipynb_checkpoints
+__pycache__
+# Model ağırlıkları (Ağır dosyalar)
+*.pt
+*.pth
+*.h5
+# Üretilen resimler (Gereksiz kalabalık)
+*.jpg
+*.png
+generated_images/
+output/
